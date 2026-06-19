@@ -1,0 +1,784 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3A6B03A82F73D862004A9579 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A6B03A72F73D862004A9579 /* WidgetKit.framework */; };
+		3A6B03AA2F73D862004A9579 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A6B03A92F73D862004A9579 /* SwiftUI.framework */; };
+		3A6B03BB2F73D864004A9579 /* FocusLockWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3A6B03A52F73D862004A9579 /* FocusLockWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3A6B02E82F72A676004A9579 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A6B02D02F72A674004A9579 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A6B02D72F72A674004A9579;
+			remoteInfo = PomodoroBlocker;
+		};
+		3A6B02F22F72A676004A9579 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A6B02D02F72A674004A9579 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A6B02D72F72A674004A9579;
+			remoteInfo = PomodoroBlocker;
+		};
+		3A6B03B92F73D864004A9579 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A6B02D02F72A674004A9579 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A6B03A42F73D862004A9579;
+			remoteInfo = FocusLockWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3A6B03BC2F73D864004A9579 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3A6B03BB2F73D864004A9579 /* FocusLockWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		3A6B02D82F72A674004A9579 /* PomodoroBlocker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PomodoroBlocker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A6B02E72F72A676004A9579 /* PomodoroBlockerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PomodoroBlockerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A6B02F12F72A676004A9579 /* PomodoroBlockerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PomodoroBlockerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A6B03A52F73D862004A9579 /* FocusLockWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FocusLockWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A6B03A72F73D862004A9579 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		3A6B03A92F73D862004A9579 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3A6B03BF2F73D864004A9579 /* Exceptions for "FocusLockWidget" folder in "FocusLockWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ControlWidget.swift,
+				FocusIntents.swift,
+				HomeWidget.swift,
+				Info.plist,
+				LiveActivityView.swift,
+			);
+			target = 3A6B03A42F73D862004A9579 /* FocusLockWidgetExtension */;
+		};
+		3A6B03E32F73E052004A9579 /* Exceptions for "PomodoroBlocker" folder in "PomodoroBlocker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3A6B02D72F72A674004A9579 /* PomodoroBlocker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3A6B02DA2F72A674004A9579 /* PomodoroBlocker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3A6B03E32F73E052004A9579 /* Exceptions for "PomodoroBlocker" folder in "PomodoroBlocker" target */,
+			);
+			path = PomodoroBlocker;
+			sourceTree = "<group>";
+		};
+		3A6B02EA2F72A676004A9579 /* PomodoroBlockerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PomodoroBlockerTests;
+			sourceTree = "<group>";
+		};
+		3A6B02F42F72A676004A9579 /* PomodoroBlockerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PomodoroBlockerUITests;
+			sourceTree = "<group>";
+		};
+		3A6B03AB2F73D862004A9579 /* FocusLockWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3A6B03BF2F73D864004A9579 /* Exceptions for "FocusLockWidget" folder in "FocusLockWidgetExtension" target */,
+			);
+			path = FocusLockWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3A6B02D52F72A674004A9579 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B02E42F72A676004A9579 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B02EE2F72A676004A9579 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B03A22F73D862004A9579 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A6B03AA2F73D862004A9579 /* SwiftUI.framework in Frameworks */,
+				3A6B03A82F73D862004A9579 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A6B02CF2F72A674004A9579 = {
+			isa = PBXGroup;
+			children = (
+				3A6B02DA2F72A674004A9579 /* PomodoroBlocker */,
+				3A6B02EA2F72A676004A9579 /* PomodoroBlockerTests */,
+				3A6B02F42F72A676004A9579 /* PomodoroBlockerUITests */,
+				3A6B03AB2F73D862004A9579 /* FocusLockWidget */,
+				3A6B03A62F73D862004A9579 /* Frameworks */,
+				3A6B02D92F72A674004A9579 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A6B02D92F72A674004A9579 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A6B02D82F72A674004A9579 /* PomodoroBlocker.app */,
+				3A6B02E72F72A676004A9579 /* PomodoroBlockerTests.xctest */,
+				3A6B02F12F72A676004A9579 /* PomodoroBlockerUITests.xctest */,
+				3A6B03A52F73D862004A9579 /* FocusLockWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3A6B03A62F73D862004A9579 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3A6B03A72F73D862004A9579 /* WidgetKit.framework */,
+				3A6B03A92F73D862004A9579 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3A6B02D72F72A674004A9579 /* PomodoroBlocker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A6B02FB2F72A676004A9579 /* Build configuration list for PBXNativeTarget "PomodoroBlocker" */;
+			buildPhases = (
+				3A6B02D42F72A674004A9579 /* Sources */,
+				3A6B02D52F72A674004A9579 /* Frameworks */,
+				3A6B02D62F72A674004A9579 /* Resources */,
+				3A6B03BC2F73D864004A9579 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A6B03BA2F73D864004A9579 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3A6B02DA2F72A674004A9579 /* PomodoroBlocker */,
+			);
+			name = PomodoroBlocker;
+			packageProductDependencies = (
+			);
+			productName = PomodoroBlocker;
+			productReference = 3A6B02D82F72A674004A9579 /* PomodoroBlocker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3A6B02E62F72A676004A9579 /* PomodoroBlockerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A6B02FE2F72A676004A9579 /* Build configuration list for PBXNativeTarget "PomodoroBlockerTests" */;
+			buildPhases = (
+				3A6B02E32F72A676004A9579 /* Sources */,
+				3A6B02E42F72A676004A9579 /* Frameworks */,
+				3A6B02E52F72A676004A9579 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A6B02E92F72A676004A9579 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3A6B02EA2F72A676004A9579 /* PomodoroBlockerTests */,
+			);
+			name = PomodoroBlockerTests;
+			packageProductDependencies = (
+			);
+			productName = PomodoroBlockerTests;
+			productReference = 3A6B02E72F72A676004A9579 /* PomodoroBlockerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3A6B02F02F72A676004A9579 /* PomodoroBlockerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A6B03012F72A676004A9579 /* Build configuration list for PBXNativeTarget "PomodoroBlockerUITests" */;
+			buildPhases = (
+				3A6B02ED2F72A676004A9579 /* Sources */,
+				3A6B02EE2F72A676004A9579 /* Frameworks */,
+				3A6B02EF2F72A676004A9579 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A6B02F32F72A676004A9579 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3A6B02F42F72A676004A9579 /* PomodoroBlockerUITests */,
+			);
+			name = PomodoroBlockerUITests;
+			packageProductDependencies = (
+			);
+			productName = PomodoroBlockerUITests;
+			productReference = 3A6B02F12F72A676004A9579 /* PomodoroBlockerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		3A6B03A42F73D862004A9579 /* FocusLockWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A6B03C02F73D864004A9579 /* Build configuration list for PBXNativeTarget "FocusLockWidgetExtension" */;
+			buildPhases = (
+				3A6B03A12F73D862004A9579 /* Sources */,
+				3A6B03A22F73D862004A9579 /* Frameworks */,
+				3A6B03A32F73D862004A9579 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3A6B03AB2F73D862004A9579 /* FocusLockWidget */,
+			);
+			name = FocusLockWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = FocusLockWidgetExtension;
+			productReference = 3A6B03A52F73D862004A9579 /* FocusLockWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3A6B02D02F72A674004A9579 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					3A6B02D72F72A674004A9579 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					3A6B02E62F72A676004A9579 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3A6B02D72F72A674004A9579;
+					};
+					3A6B02F02F72A676004A9579 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3A6B02D72F72A674004A9579;
+					};
+					3A6B03A42F73D862004A9579 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 3A6B02D32F72A674004A9579 /* Build configuration list for PBXProject "PomodoroBlocker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3A6B02CF2F72A674004A9579;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3ABCB06A2FCDB7C30034064D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3A6B02D92F72A674004A9579 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3A6B02D72F72A674004A9579 /* PomodoroBlocker */,
+				3A6B02E62F72A676004A9579 /* PomodoroBlockerTests */,
+				3A6B02F02F72A676004A9579 /* PomodoroBlockerUITests */,
+				3A6B03A42F73D862004A9579 /* FocusLockWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3A6B02D62F72A674004A9579 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B02E52F72A676004A9579 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B02EF2F72A676004A9579 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B03A32F73D862004A9579 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3A6B02D42F72A674004A9579 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B02E32F72A676004A9579 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B02ED2F72A676004A9579 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A6B03A12F73D862004A9579 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3A6B02E92F72A676004A9579 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A6B02D72F72A674004A9579 /* PomodoroBlocker */;
+			targetProxy = 3A6B02E82F72A676004A9579 /* PBXContainerItemProxy */;
+		};
+		3A6B02F32F72A676004A9579 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A6B02D72F72A674004A9579 /* PomodoroBlocker */;
+			targetProxy = 3A6B02F22F72A676004A9579 /* PBXContainerItemProxy */;
+		};
+		3A6B03BA2F73D864004A9579 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A6B03A42F73D862004A9579 /* FocusLockWidgetExtension */;
+			targetProxy = 3A6B03B92F73D864004A9579 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3A6B02F92F72A676004A9579 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3A6B02FA2F72A676004A9579 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3A6B02FC2F72A676004A9579 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PomodoroBlocker/PomodoroBlocker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5F2X2X4H7P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PomodoroBlocker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spark Pulse";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Spark Pulse uses the camera to capture photos for events and routines.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Spark Pulse uses the microphone to record voice ideas in your Idea Box.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Spark Pulse accesses your photos to attach images to events and your profile.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.devberg.sparkpulse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3A6B02FD2F72A676004A9579 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PomodoroBlocker/PomodoroBlocker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5F2X2X4H7P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PomodoroBlocker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spark Pulse";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Spark Pulse uses the camera to capture photos for events and routines.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Spark Pulse uses the microphone to record voice ideas in your Idea Box.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Spark Pulse accesses your photos to attach images to events and your profile.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.devberg.sparkpulse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3A6B02FF2F72A676004A9579 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devbergs.PomodoroBlockerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PomodoroBlocker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PomodoroBlocker";
+			};
+			name = Debug;
+		};
+		3A6B03002F72A676004A9579 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devbergs.PomodoroBlockerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PomodoroBlocker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PomodoroBlocker";
+			};
+			name = Release;
+		};
+		3A6B03022F72A676004A9579 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devbergs.PomodoroBlockerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PomodoroBlocker;
+			};
+			name = Debug;
+		};
+		3A6B03032F72A676004A9579 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devbergs.PomodoroBlockerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PomodoroBlocker;
+			};
+			name = Release;
+		};
+		3A6B03BD2F73D864004A9579 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ALLOW_ENTITLEMENTS_MODIFICATION = YES;
+				CODE_SIGN_ENTITLEMENTS = FocusLockWidget/FocusLockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5F2X2X4H7P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusLockWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spark Pulse";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.devberg.sparkpulse.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3A6B03BE2F73D864004A9579 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ALLOW_ENTITLEMENTS_MODIFICATION = YES;
+				CODE_SIGN_ENTITLEMENTS = FocusLockWidget/FocusLockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5F2X2X4H7P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusLockWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spark Pulse";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.devberg.sparkpulse.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A6B02D32F72A674004A9579 /* Build configuration list for PBXProject "PomodoroBlocker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A6B02F92F72A676004A9579 /* Debug */,
+				3A6B02FA2F72A676004A9579 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A6B02FB2F72A676004A9579 /* Build configuration list for PBXNativeTarget "PomodoroBlocker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A6B02FC2F72A676004A9579 /* Debug */,
+				3A6B02FD2F72A676004A9579 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A6B02FE2F72A676004A9579 /* Build configuration list for PBXNativeTarget "PomodoroBlockerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A6B02FF2F72A676004A9579 /* Debug */,
+				3A6B03002F72A676004A9579 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A6B03012F72A676004A9579 /* Build configuration list for PBXNativeTarget "PomodoroBlockerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A6B03022F72A676004A9579 /* Debug */,
+				3A6B03032F72A676004A9579 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A6B03C02F73D864004A9579 /* Build configuration list for PBXNativeTarget "FocusLockWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A6B03BD2F73D864004A9579 /* Debug */,
+				3A6B03BE2F73D864004A9579 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3ABCB06A2FCDB7C30034064D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.14.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+	};
+	rootObject = 3A6B02D02F72A674004A9579 /* Project object */;
+}

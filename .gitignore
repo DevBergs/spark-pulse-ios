@@ -1,0 +1,16 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+*.moved-aside
+*.hmap
+
+# macOS
+.DS_Store
+
+# Secrets
+GoogleService-Info.plist
+*.p8
+*.p12
+*.mobileprovision

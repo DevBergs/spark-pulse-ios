@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>lv.devberg.sparkpulse.refresh</string>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>focuslock</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>endel</string>
+		<string>bear</string>
+		<string>spotify</string>
+		<string>nikerunclub</string>
+		<string>x-apple-fitness</string>
+		<string>calm</string>
+		<string>headspace</string>
+		<string>forest</string>
+		<string>mobilenotes</string>
+		<string>whatsapp</string>
+		<string>notion</string>
+		<string>obsidian</string>
+		<string>drafts5</string>
+		<string>goodlinks</string>
+		<string>streaks</string>
+		<string>oura</string>
+		<string>daylio</string>
+		<string>mela</string>
+		<string>things3</string>
+		<string>omnifocus</string>
+		<string>todoist</string>
+		<string>1password</string>
+		<string>youtube</string>
+		<string>audible</string>
+		<string>insight-timer</string>
+		<string>waking-up</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>fetch</string>
+		<string>processing</string>
+	</array>
+	<key>nssupportsLiveActivities</key>
+	<true/>
+</dict>
+</plist>
